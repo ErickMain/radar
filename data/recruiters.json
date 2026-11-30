@@ -67,34 +67,6 @@
       "outreach_source": "groq"
     },
     {
-      "id": "d33c9ec1cba04c01",
-      "name": "Cristiane Freitas",
-      "profile_url": "https://br.linkedin.com/in/cristiane-freitas-6a281ba",
-      "headline": "Analista de Recrutamento e Seleção | Especialista em R&S End-to-End | Gupy | LinkedIn Recruiter | Redução de Turnover & Aumento de NPS",
-      "is_recruiter": true,
-      "country": "BR",
-      "companies": [
-        "Telefónica Tech"
-      ],
-      "jobs": [
-        {
-          "id": "fbe0bf3db75b40c3",
-          "title": "Analista Operações Jr. - redes privadas",
-          "company": "Telefónica Tech",
-          "url": "https://br.linkedin.com/jobs/view/analista-opera%C3%A7%C3%B5es-jr-redes-privadas-at-telef%C3%B3nica-tech-4482298652",
-          "score": 72,
-          "fit_level": "alto",
-          "found_at": "2026-10-28T16:54:23.980000+00:00"
-        }
-      ],
-      "first_seen": "2026-10-28T16:56:53.743336+00:00",
-      "last_seen": "2026-10-28T16:56:53.743336+00:00",
-      "message": "Olá Cristiane, a oportunidade de Analista Operações Jr. me interessa bastante. Trabalho com provisionamento de ramais e dispositivos IP e realizo diagnóstico de problemas de áudio, registro SIP, NAT e firewall. Acredito que minhas habilidades podem contribuir na gestão das redes privadas. Posso enviar meu currículo?",
-      "priority": 58,
-      "invite_note": "Oi Cristiane, vi a vaga Analista Operações Jr. – redes privadas na Telefónica Tech e me chamou atenção por envolver suporte técnico avançado. Tenho experiência com análise de protocolos SIP e RTP, além de troubleshooting de SBCs. Vamos nos conectar?",
-      "outreach_source": "groq"
-    },
-    {
       "id": "efe87e519ed1a9b6",
       "name": "Kharinna Rocha Leonardo",
       "profile_url": "https://br.linkedin.com/in/kharinna-rocha-leonardo-549367b",
@@ -148,6 +120,34 @@
       "message": "Roberta, a oportunidade de Analista de Suporte Técnico Pleno parece alinhada ao meu trabalho com suporte de telefonia IP e troubleshooting de SBCs. Também tenho experiência em análise de logs SIP e captura de tráfego com Wireshark. Posso te mandar meu currículo?",
       "priority": 55,
       "invite_note": "Oi Roberta, vi a vaga de Analista de Suporte Técnico Pleno na Quality Digital e me identifiquei pelo meu suporte especializado em telefonia IP e VoIP, além da análise de protocolos SIP e RTP. Vamos nos conectar?",
+      "outreach_source": "groq"
+    },
+    {
+      "id": "d33c9ec1cba04c01",
+      "name": "Cristiane Freitas",
+      "profile_url": "https://br.linkedin.com/in/cristiane-freitas-6a281ba",
+      "headline": "Analista de Recrutamento e Seleção | Especialista em R&S End-to-End | Gupy | LinkedIn Recruiter | Redução de Turnover & Aumento de NPS",
+      "is_recruiter": true,
+      "country": "BR",
+      "companies": [
+        "Telefónica Tech"
+      ],
+      "jobs": [
+        {
+          "id": "fbe0bf3db75b40c3",
+          "title": "Analista Operações Jr. - redes privadas",
+          "company": "Telefónica Tech",
+          "url": "https://br.linkedin.com/jobs/view/analista-opera%C3%A7%C3%B5es-jr-redes-privadas-at-telef%C3%B3nica-tech-4482298652",
+          "score": 72,
+          "fit_level": "alto",
+          "found_at": "2026-10-28T16:54:23.980000+00:00"
+        }
+      ],
+      "first_seen": "2026-10-28T16:56:53.743336+00:00",
+      "last_seen": "2026-10-28T16:56:53.743336+00:00",
+      "message": "Olá Cristiane, a oportunidade de Analista Operações Jr. me interessa bastante. Trabalho com provisionamento de ramais e dispositivos IP e realizo diagnóstico de problemas de áudio, registro SIP, NAT e firewall. Acredito que minhas habilidades podem contribuir na gestão das redes privadas. Posso enviar meu currículo?",
+      "priority": 52,
+      "invite_note": "Oi Cristiane, vi a vaga Analista Operações Jr. – redes privadas na Telefónica Tech e me chamou atenção por envolver suporte técnico avançado. Tenho experiência com análise de protocolos SIP e RTP, além de troubleshooting de SBCs. Vamos nos conectar?",
       "outreach_source": "groq"
     },
     {
@@ -926,5 +926,5 @@
       "outreach_source": "fallback"
     }
   ],
-  "last_updated": "2026-11-27T19:46:47.620810+00:00"
+  "last_updated": "2026-11-30T23:52:10.603292+00:00"
 }
