@@ -459,34 +459,6 @@
       "outreach_source": "groq"
     },
     {
-      "id": "033b44075a6c8a5f",
-      "name": "Nahid Shaikh",
-      "profile_url": "https://in.linkedin.com/in/nahid-shaikh09",
-      "headline": "Lead Technical Recruiter at Stack",
-      "is_recruiter": true,
-      "country": "IN",
-      "companies": [
-        "IntelStack"
-      ],
-      "jobs": [
-        {
-          "id": "6c37f9a38c50fe7e",
-          "title": "L1 Network Operations Engineer",
-          "company": "IntelStack",
-          "url": "https://pl.linkedin.com/jobs/view/l1-network-operations-engineer-at-intelstack-4485810108",
-          "score": 65,
-          "fit_level": "medio",
-          "found_at": "2026-11-05T18:25:55.235500+00:00"
-        }
-      ],
-      "first_seen": "2026-11-05T18:26:30.057306+00:00",
-      "last_seen": "2026-11-05T18:26:30.057306+00:00",
-      "message": "Obrigado por aceitar, Nahid! A posição de L1 Network Operations Engineer combina bem com minha atuação em análise de protocolos SIP e RTP e no diagnóstico de problemas de áudio, NAT e firewalls. Posso enviar meu currículo?",
-      "priority": 41,
-      "invite_note": "Olá Nahid, vi a vaga de L1 Network Operations Engineer na IntelStack e achei interessante. Tenho experiência em troubleshooting de SBCs e análise de tráfego SIP/RTP, que são essenciais para a operação de redes de voz. Vamos nos conectar?",
-      "outreach_source": "groq"
-    },
-    {
       "id": "d38469a6348b6994",
       "name": "Brigitte Cooney",
       "profile_url": "https://au.linkedin.com/in/brigittecooney",
@@ -624,6 +596,34 @@
       "message": "Obrigado por aceitar, Balaji! A posição de NOCC parece combinar com meu trabalho em análise de SIP e RTP e no provisionamento de dispositivos IP em ambientes críticos. Como posso enviar meu currículo para avançarmos?",
       "priority": 38,
       "invite_note": "Olá Balaji, vi a vaga de Network Operations Control Center na TCS e achei interessante. Tenho experiência com suporte especializado em telefonia IP, análise de protocolos SIP e troubleshooting de SBCs, que se alinham ao ambiente de NOC. Vamos conectar?",
+      "outreach_source": "groq"
+    },
+    {
+      "id": "033b44075a6c8a5f",
+      "name": "Nahid Shaikh",
+      "profile_url": "https://in.linkedin.com/in/nahid-shaikh09",
+      "headline": "Lead Technical Recruiter at Stack",
+      "is_recruiter": true,
+      "country": "IN",
+      "companies": [
+        "IntelStack"
+      ],
+      "jobs": [
+        {
+          "id": "6c37f9a38c50fe7e",
+          "title": "L1 Network Operations Engineer",
+          "company": "IntelStack",
+          "url": "https://pl.linkedin.com/jobs/view/l1-network-operations-engineer-at-intelstack-4485810108",
+          "score": 65,
+          "fit_level": "medio",
+          "found_at": "2026-11-05T18:25:55.235500+00:00"
+        }
+      ],
+      "first_seen": "2026-11-05T18:26:30.057306+00:00",
+      "last_seen": "2026-11-05T18:26:30.057306+00:00",
+      "message": "Obrigado por aceitar, Nahid! A posição de L1 Network Operations Engineer combina bem com minha atuação em análise de protocolos SIP e RTP e no diagnóstico de problemas de áudio, NAT e firewalls. Posso enviar meu currículo?",
+      "priority": 35,
+      "invite_note": "Olá Nahid, vi a vaga de L1 Network Operations Engineer na IntelStack e achei interessante. Tenho experiência em troubleshooting de SBCs e análise de tráfego SIP/RTP, que são essenciais para a operação de redes de voz. Vamos nos conectar?",
       "outreach_source": "groq"
     },
     {
@@ -926,5 +926,5 @@
       "outreach_source": "groq"
     }
   ],
-  "last_updated": "2026-12-04T19:33:35.487961+00:00"
+  "last_updated": "2026-12-08T00:14:43.942490+00:00"
 }
