@@ -129,7 +129,7 @@
         "networking"
       ],
       "last_seen_at": "2026-09-29T16:44:28.439665+00:00",
-      "verified_at": "2026-11-27T19:46:47.622622+00:00",
+      "verified_at": "2026-12-11T04:02:23.400440+00:00",
       "work_mode": "remote"
     },
     {
@@ -393,7 +393,7 @@
         "network"
       ],
       "last_seen_at": "2026-09-25T15:43:53.421941+00:00",
-      "verified_at": "2026-11-27T19:46:47.622622+00:00",
+      "verified_at": "2026-12-11T04:02:23.400440+00:00",
       "work_mode": "country_locked"
     },
     {
@@ -1179,7 +1179,7 @@
       "target_company": false,
       "priority_skills": [],
       "last_seen_at": "2026-10-14T15:41:11.477749+00:00",
-      "verified_at": "2026-12-08T00:14:43.944063+00:00",
+      "verified_at": "2026-12-11T04:02:23.400440+00:00",
       "work_mode": "onsite"
     },
     {
@@ -1443,7 +1443,7 @@
       ],
       "last_seen_at": "2026-11-04T18:23:17.214291+00:00",
       "work_mode": "onsite",
-      "verified_at": "2026-12-03T13:04:01.756322+00:00"
+      "verified_at": "2026-12-11T04:02:23.400440+00:00"
     },
     {
       "id": "97d85a8d75393577",
@@ -1572,7 +1572,7 @@
       "priority_skills": [
         "network"
       ],
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00",
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00",
       "verified_at": "2026-10-19T17:18:39.158506+00:00",
       "work_mode": "country_locked"
     },
@@ -1834,135 +1834,6 @@
       "last_seen_at": "2026-11-17T19:31:51.763938+00:00",
       "work_mode": "",
       "verified_at": "2026-12-08T22:12:08.514305+00:00"
-    },
-    {
-      "id": "7349964f4f137bce",
-      "title": "VoIP Engineer",
-      "company": "Aptive Environmental",
-      "location": "Provo, Utah, Estados Unidos",
-      "salary": "",
-      "description": "",
-      "url": "https://www.linkedin.com/jobs/view/voip-engineer-at-aptive-environmental-4469242379",
-      "source": "LinkedIn",
-      "published_at": "2026-10-10",
-      "found_at": "2026-10-26T17:06:06.829958+00:00",
-      "score": 30,
-      "score_breakdown": {
-        "skills": 3,
-        "location": 0,
-        "level": 10,
-        "keywords": 2,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 0,
-        "title": 10,
-        "overseas": 0
-      },
-      "skills_match": [
-        "voip"
-      ],
-      "skills_gap": [
-        "3cx",
-        "active directory",
-        "algar",
-        "algar telecom",
-        "analise de logs",
-        "asterisk",
-        "atendimento tecnico",
-        "avaya",
-        "aws",
-        "azure",
-        "bgp",
-        "broadworks",
-        "call center",
-        "cdr",
-        "cisco",
-        "cloud",
-        "codec",
-        "codecs",
-        "comunicacoes unificadas",
-        "contact center",
-        "cybersecurity",
-        "digitro",
-        "dns",
-        "documentacao tecnica",
-        "e1",
-        "embratel",
-        "firewall",
-        "fortigate",
-        "freeswitch",
-        "g.711",
-        "g.729",
-        "gateway",
-        "gcp",
-        "genesys",
-        "grandstream",
-        "huawei",
-        "intelbras",
-        "ip pbx",
-        "isdn",
-        "khomp",
-        "leucotron",
-        "linux",
-        "mikrotik",
-        "nat",
-        "network",
-        "networking",
-        "nivel 2",
-        "noc",
-        "olt",
-        "operadora",
-        "ordem de servico",
-        "pabx",
-        "pabx ip",
-        "qos",
-        "ramais",
-        "ramal",
-        "rede",
-        "redes",
-        "rtp",
-        "sbc",
-        "sd-wan",
-        "seguranca da informacao",
-        "session border controller",
-        "sip",
-        "sip trunk",
-        "sql server",
-        "srtp",
-        "stun",
-        "suporte nivel 2",
-        "suporte tecnico",
-        "teams",
-        "tim brasil",
-        "troubleshooting",
-        "turn",
-        "unified communications",
-        "ura",
-        "vlan",
-        "vmware",
-        "vpn",
-        "webex",
-        "windows server",
-        "wireguard",
-        "wireshark",
-        "yealink",
-        "zoom phone"
-      ],
-      "fit_level": "baixo",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": null,
-      "valid_through": null,
-      "company_logo": "https://media.licdn.com/dms/image/v2/C560BAQFP1MnlOPeDNg/company-logo_100_100/company-logo_100_100/0/1632436129132/aptive_environmental_logo?e=2147483647&v=beta&t=LVF7PxzKGkEaWEwA9K3zs6ERpursWlVcUJ5-F93U4ik",
-      "is_overseas": true,
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [],
-      "last_seen_at": "2026-11-09T21:15:10.674983+00:00",
-      "work_mode": "onsite",
-      "verified_at": "2026-12-03T13:04:01.756322+00:00"
     },
     {
       "id": "676bd25bdd2f3603",
@@ -2757,7 +2628,7 @@
       ],
       "work_mode": "onsite",
       "last_seen_at": "2026-11-11T18:16:36.079174+00:00",
-      "verified_at": "2026-11-30T23:52:10.605228+00:00"
+      "verified_at": "2026-12-11T04:02:23.400440+00:00"
     },
     {
       "id": "85add542ab766738",
@@ -3023,135 +2894,6 @@
       "work_mode": "onsite",
       "last_seen_at": "2026-11-20T18:57:38.846609+00:00",
       "verified_at": "2026-12-10T01:14:38.354373+00:00"
-    },
-    {
-      "id": "3d01dfd17472b7a4",
-      "title": "FBS (Mexico) - Application Development & Telecom Support Engineer",
-      "company": "Farmers Insurance Careers Mexico",
-      "location": "México, México",
-      "salary": "",
-      "description": "Farmers– where ambition meets opportunity. Farmers is known for more than its unforgettable jingle – it’s a team with a passion for purpose and making a real difference in people’s lives. Farmers employees deliver peace of mind when it matters most. The organization’s results-driven, high-performance culture thrives on creativity, accountability and bold solutions. Here, growth isn’t just a goal – it’s a way of life for both the organization and every individual on the team. Farmers employees tackle challenges head-on, learn from every experience and measure their impact on the customers who trust them. Join us and help power the success of Farmers. As a team member, you’ll collaborate with Farmers’ award-winning workforce, benefit from a culture of innovation and support and contribute to their mission of delivering protection and peace of mind to millions of U.S. customers. Ready to make your mark? Discover Farmers’ vibrant culture and explore career opportunities at www.Farmers.com/careers/corporate. Job Summary We are seeking an experienced Application Subject Matter Expert II to support the Farmers Voice Advantage team. This position plays a key role in the administration, maintenance, and enhancement of Farmers' telephony and call-routing solutions, primarily focused on Cisco Webex Calling , Cisco CVP IVR , and SQL-driven routing configurations . The ideal candidate will possess strong technical expertise in telecommunications and voice platforms, with hands-on experience administering Cisco Webex Calling environments, configuring call routing solutions, and managing SQL database records. This individual must also be comfortable collaborating with both technical and non-technical stakeholders to support business operations. Key Responsibilities Administer and support Cisco Webex Calling environments. Configure and maintain: Locations Users Hunt Groups Auto Attendants Calling features and end-user devices Manage and maintain SQL database records used for IVR and call-routing decisions. Support additions, modifications, and removals of routing configurations in Cisco CVP environments. Troubleshoot telephony, routing, and voice platform issues. Analyze application and configuration impacts across integrated systems. Collaborate with business and technical teams to understand requirements and implement solutions. Provide operational support, issue resolution, and technical guidance to stakeholders. Participate in testing, implementation, and validation activities for system enhancements. Ensure solutions align with business needs, scalability requirements, and operational standards. Required Qualifications 4-6 years of experience in application support, telecommunications, voice platforms, or related technical roles. Hands-on experience with: Cisco Webex Calling Hunt Groups and Auto Attendants administration Cisco telephony concepts and call routing SQL databases and query execution Experience with Cisco CVP (Customer Voice Portal). Strong unde",
-      "url": "https://mx.linkedin.com/jobs/view/fbs-mexico-application-development-telecom-support-engineer-at-farmers-insurance-careers-mexico-4487825516",
-      "source": "LinkedIn",
-      "published_at": "2026-11-10",
-      "found_at": "2026-11-11T18:16:24.916196+00:00",
-      "score": 35,
-      "score_breakdown": {
-        "skills": 6,
-        "location": 0,
-        "level": 10,
-        "keywords": 4,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 0,
-        "title": 10,
-        "overseas": 0
-      },
-      "skills_match": [
-        "cisco",
-        "teams",
-        "webex"
-      ],
-      "skills_gap": [
-        "3cx",
-        "active directory",
-        "algar",
-        "algar telecom",
-        "analise de logs",
-        "asterisk",
-        "atendimento tecnico",
-        "avaya",
-        "aws",
-        "azure",
-        "bgp",
-        "broadworks",
-        "call center",
-        "cdr",
-        "cloud",
-        "codec",
-        "codecs",
-        "comunicacoes unificadas",
-        "contact center",
-        "cybersecurity",
-        "digitro",
-        "dns",
-        "documentacao tecnica",
-        "e1",
-        "embratel",
-        "firewall",
-        "fortigate",
-        "freeswitch",
-        "g.711",
-        "g.729",
-        "gateway",
-        "gcp",
-        "genesys",
-        "grandstream",
-        "huawei",
-        "intelbras",
-        "ip pbx",
-        "isdn",
-        "khomp",
-        "leucotron",
-        "linux",
-        "mikrotik",
-        "nat",
-        "network",
-        "networking",
-        "nivel 2",
-        "noc",
-        "olt",
-        "operadora",
-        "ordem de servico",
-        "pabx",
-        "pabx ip",
-        "qos",
-        "ramais",
-        "ramal",
-        "rede",
-        "redes",
-        "rtp",
-        "sbc",
-        "sd-wan",
-        "seguranca da informacao",
-        "session border controller",
-        "sip",
-        "sip trunk",
-        "sql server",
-        "srtp",
-        "stun",
-        "suporte nivel 2",
-        "suporte tecnico",
-        "tim brasil",
-        "troubleshooting",
-        "turn",
-        "unified communications",
-        "ura",
-        "vlan",
-        "vmware",
-        "voip",
-        "vpn",
-        "windows server",
-        "wireguard",
-        "wireshark",
-        "yealink",
-        "zoom phone"
-      ],
-      "fit_level": "baixo",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": null,
-      "valid_through": "2026-12-10T21:59:47.000Z",
-      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQF_WUpH2AwlUg/company-logo_100_100/B4DaBjSnZpIQAI-/0/1788372219714?e=2147483647&v=beta&t=q_2-S4PXr6bjZ4DE--FU3Zg2Fzu6vPKMNlLngPh_6pk",
-      "is_overseas": true,
-      "latam_ok": true,
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [],
-      "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
     },
     {
       "id": "be77e6996d7d8438",
@@ -3555,140 +3297,6 @@
       "verified_at": "2026-12-08T22:12:08.514305+00:00"
     },
     {
-      "id": "af4fc7f79ba09b8f",
-      "title": "Network Operations Tier II Analyst",
-      "company": "Peraton",
-      "location": "Ashburn, Virgínia, Estados Unidos",
-      "salary": "",
-      "description": "About Peraton Peraton is a next-generation national security company that drives missions of consequence spanning the globe and extending to the farthest reaches of the galaxy. As the world's leading mission capability integrator and transformative enterprise IT provider, we deliver trusted, highly differentiated solutions and technologies to protect our nation and allies. Peraton operates at the critical nexus between traditional and nontraditional threats across all domains: land, sea, space, air, and cyberspace. The company serves as a valued partner to essential government agencies and supports every branch of the U.S. armed forces. Each day, our employees solve the most daunting challenges that our customers face. Visit peraton.com to learn how we're keeping people around the world safe and secure. About The Role Peraton is seeking a Network Operations Tier II Analyst to join our team of qualified and diverse individuals. In this role, you will support Customs and Border Protection (CBP) Network Management Support Services, providing advanced operational support for CBP network infrastructure. The Tier II Analyst serves as the escalation point for complex network incidents, performing in-depth troubleshooting and restoration activities to maintain network availability, performance, and security. Location: This is a hybrid position based in either Orlando, FL; Ashburn, VA; or Springfield, VA. Candidates must reside near one of these locations to be considered. Day to Day Responsibilities: Provide Tier II support for enterprise network incidents, conducting advanced troubleshooting and root cause analysis for issues escalated from Tier I analysts. Diagnose and resolve complex WAN, LAN, MAN, VPN, routing, switching, wireless, and network security incidents within established service level agreements (SLAs). Monitor network performance, identify trends, analyze recurring issues, and recommend corrective actions to improve network reliability and operational efficiency. Lead incident response activities for priority and high-severity outages, coordinating technical resources and communicating status updates to stakeholders and leadership. Review and validate Tier I troubleshooting efforts, providing technical guidance, mentoring, and knowledge transfer to junior analysts. Support change management activities, including implementation, validation, and rollback of network changes in accordance with established procedures and maintenance windows. Document troubleshooting procedures, resolution activities, root cause findings, and lessons learned in incident and knowledge management systems. Collaborate with engineering, cybersecurity, telecommunications, cloud, and infrastructure teams to resolve cross-functional issues and manage operational dependencies. Participate in problem management activities, conducting post-incident reviews and developing preventative measures to reduce future outages. Support network maintenance, upgrades, patching, and t",
-      "url": "https://www.linkedin.com/jobs/view/network-operations-tier-ii-analyst-at-peraton-4489812080",
-      "source": "LinkedIn",
-      "published_at": "2026-11-13",
-      "found_at": "2026-11-13T18:20:24.171383+00:00",
-      "score": 49,
-      "score_breakdown": {
-        "skills": 12,
-        "location": 0,
-        "level": 20,
-        "keywords": 10,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 3,
-        "title": 10,
-        "overseas": 0
-      },
-      "skills_match": [
-        "cloud",
-        "cybersecurity",
-        "network",
-        "teams",
-        "troubleshooting",
-        "vpn"
-      ],
-      "skills_gap": [
-        "3cx",
-        "active directory",
-        "algar",
-        "algar telecom",
-        "analise de logs",
-        "asterisk",
-        "atendimento tecnico",
-        "avaya",
-        "aws",
-        "azure",
-        "bgp",
-        "broadworks",
-        "call center",
-        "cdr",
-        "cisco",
-        "codec",
-        "codecs",
-        "comunicacoes unificadas",
-        "contact center",
-        "digitro",
-        "dns",
-        "documentacao tecnica",
-        "e1",
-        "embratel",
-        "firewall",
-        "fortigate",
-        "freeswitch",
-        "g.711",
-        "g.729",
-        "gateway",
-        "gcp",
-        "genesys",
-        "grandstream",
-        "huawei",
-        "intelbras",
-        "ip pbx",
-        "isdn",
-        "khomp",
-        "leucotron",
-        "linux",
-        "mikrotik",
-        "nat",
-        "networking",
-        "nivel 2",
-        "noc",
-        "olt",
-        "operadora",
-        "ordem de servico",
-        "pabx",
-        "pabx ip",
-        "qos",
-        "ramais",
-        "ramal",
-        "rede",
-        "redes",
-        "rtp",
-        "sbc",
-        "sd-wan",
-        "seguranca da informacao",
-        "session border controller",
-        "sip",
-        "sip trunk",
-        "sql server",
-        "srtp",
-        "stun",
-        "suporte nivel 2",
-        "suporte tecnico",
-        "tim brasil",
-        "turn",
-        "unified communications",
-        "ura",
-        "vlan",
-        "vmware",
-        "voip",
-        "webex",
-        "windows server",
-        "wireguard",
-        "wireshark",
-        "yealink",
-        "zoom phone"
-      ],
-      "fit_level": "baixo",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": null,
-      "valid_through": "2026-12-13T18:18:08.000Z",
-      "company_logo": "https://media.licdn.com/dms/image/v2/D4E0BAQFk1Pg7xa6iog/company-logo_100_100/B4EZmCJwuEKsAU-/0/1758825222228/peraton_logo?e=2147483647&v=beta&t=oTAZ_d-ILtGYzLVRnNC4T7Al2YWh8ERKm2_8eJaBH6g",
-      "is_overseas": true,
-      "latam_ok": false,
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [
-        "cloud",
-        "cybersecurity",
-        "network"
-      ],
-      "work_mode": "onsite",
-      "last_seen_at": "2026-11-16T20:47:18.306761+00:00",
-      "verified_at": "2026-12-04T19:33:35.489981+00:00"
-    },
-    {
       "id": "f3619dfa1d7563f3",
       "title": "Técnico de Telecomunicações - Uberaba/MG",
       "company": "Indra Group",
@@ -3821,7 +3429,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "72cc160dc7cd305b",
@@ -4084,7 +3692,8 @@
         "unified communications"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-11-30T23:52:10.571380+00:00"
+      "last_seen_at": "2026-11-30T23:52:10.571380+00:00",
+      "verified_at": "2026-12-11T04:02:23.400440+00:00"
     },
     {
       "id": "b919b02347435198",
@@ -4484,136 +4093,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
-    },
-    {
-      "id": "d216b0c24cedfe1c",
-      "title": "Assistente de Suporte Técnico",
-      "company": "Bestway Seeds do Brasil",
-      "location": "Uberlândia, MG",
-      "salary": "",
-      "description": "Atividades: Configuração de computadores e periféricos, instalação de sistema operacional e softwares em geral, suporte a usuário, diagnóstico de rede. Conhecimentos Específicos: Windows 7/ 8 / 10 e 11, configuração de impressoras, suporte a usuários Windows, conhecimento básico de eletricidade (voltagem, amperagem e consumo). Local de trabalho: Unidade 2 - BR 365 (sentido Monte Alegre) - Obs* disponibilidade para atuar nas demais Unidades Horário de trabalho: seg a sex - comercial - 44h semanais Benefícios: refeição na empresa (desconto de R$2,81/mês), vale alimentação (R$400,00), vale transporte ou auxilio combustivel (R$600,00)* e seguro de vida. Auxilio combustivel é necessário ir de veiculo (carro), ter CNHB e trabalhar na unidade 02. Show more Show less",
-      "url": "https://br.linkedin.com/jobs/view/assistente-de-suporte-t%C3%A9cnico-at-bestway-seeds-do-brasil-4487857280",
-      "source": "LinkedIn",
-      "published_at": "2026-11-10",
-      "found_at": "2026-11-19T19:16:57.190844+00:00",
-      "score": 49,
-      "score_breakdown": {
-        "skills": 2,
-        "location": 20,
-        "level": 10,
-        "keywords": 2,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 0,
-        "title": 10,
-        "overseas": 0
-      },
-      "skills_match": [
-        "rede"
-      ],
-      "skills_gap": [
-        "3cx",
-        "active directory",
-        "algar",
-        "algar telecom",
-        "analise de logs",
-        "asterisk",
-        "atendimento tecnico",
-        "avaya",
-        "aws",
-        "azure",
-        "bgp",
-        "broadworks",
-        "call center",
-        "cdr",
-        "cisco",
-        "cloud",
-        "codec",
-        "codecs",
-        "comunicacoes unificadas",
-        "contact center",
-        "cybersecurity",
-        "digitro",
-        "dns",
-        "documentacao tecnica",
-        "e1",
-        "embratel",
-        "firewall",
-        "fortigate",
-        "freeswitch",
-        "g.711",
-        "g.729",
-        "gateway",
-        "gcp",
-        "genesys",
-        "grandstream",
-        "huawei",
-        "intelbras",
-        "ip pbx",
-        "isdn",
-        "khomp",
-        "leucotron",
-        "linux",
-        "mikrotik",
-        "nat",
-        "network",
-        "networking",
-        "nivel 2",
-        "noc",
-        "olt",
-        "operadora",
-        "ordem de servico",
-        "pabx",
-        "pabx ip",
-        "qos",
-        "ramais",
-        "ramal",
-        "redes",
-        "rtp",
-        "sbc",
-        "sd-wan",
-        "seguranca da informacao",
-        "session border controller",
-        "sip",
-        "sip trunk",
-        "sql server",
-        "srtp",
-        "stun",
-        "suporte nivel 2",
-        "suporte tecnico",
-        "teams",
-        "tim brasil",
-        "troubleshooting",
-        "turn",
-        "unified communications",
-        "ura",
-        "vlan",
-        "vmware",
-        "voip",
-        "vpn",
-        "webex",
-        "windows server",
-        "wireguard",
-        "wireshark",
-        "yealink",
-        "zoom phone"
-      ],
-      "fit_level": "baixo",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": null,
-      "valid_through": "2026-12-10T23:14:10.000Z",
-      "company_logo": "https://media.licdn.com/dms/image/v2/C4D0BAQG7nQf5nmV4ag/company-logo_100_100/company-logo_100_100/0/1635551954225?e=2147483647&v=beta&t=ls2qmKZlmyCGDawnOdQ8P8VC1J8lY6O_Bdau-hXzejs",
-      "is_overseas": false,
-      "latam_ok": false,
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [],
-      "work_mode": "",
-      "last_seen_at": "2026-12-08T22:12:08.491545+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "407a9b6f2042ff98",
@@ -4744,7 +4224,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "adb3f025ff0fb62e",
@@ -4875,7 +4355,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "3a1c74cd0d9674a7",
@@ -5009,7 +4489,7 @@
         "unified communications"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-03T13:04:01.743693+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "df56fe513f35de91",
@@ -5410,7 +4890,7 @@
         "networking"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "2c4f2860c6848c06",
@@ -5539,7 +5019,8 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-03T13:04:01.743693+00:00"
+      "last_seen_at": "2026-12-03T13:04:01.743693+00:00",
+      "verified_at": "2026-12-11T04:02:23.400440+00:00"
     },
     {
       "id": "202a1f9950b4cd59",
@@ -5806,7 +5287,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "114f89b3d0c5d6d9",
@@ -6198,7 +5679,8 @@
         "network"
       ],
       "work_mode": "remote",
-      "last_seen_at": "2026-12-03T13:04:01.743693+00:00"
+      "last_seen_at": "2026-12-03T13:04:01.743693+00:00",
+      "verified_at": "2026-12-11T04:02:23.400440+00:00"
     },
     {
       "id": "9ac763a0a4a0390d",
@@ -6466,7 +5948,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "cf4864850756920e",
@@ -6596,7 +6078,7 @@
       "priority_skills": [],
       "work_mode": "onsite",
       "last_seen_at": "2026-11-24T20:59:11.424264+00:00",
-      "verified_at": "2026-12-08T00:14:43.944063+00:00"
+      "verified_at": "2026-12-11T04:02:23.400440+00:00"
     },
     {
       "id": "7e3b283728e4d8a4",
@@ -6727,7 +6209,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "2647329ab0d744d4",
@@ -7256,7 +6738,7 @@
       ],
       "work_mode": "onsite",
       "last_seen_at": "2026-11-26T19:58:14.792917+00:00",
-      "verified_at": "2026-12-08T00:14:43.944063+00:00"
+      "verified_at": "2026-12-11T04:02:23.400440+00:00"
     },
     {
       "id": "b6b9e218104fd606",
@@ -7384,7 +6866,7 @@
       "target_company": true,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "32dfaedb899df30d",
@@ -7648,7 +7130,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "90f912e9252ae9d1",
@@ -8046,7 +7528,7 @@
         "sd-wan"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "51b46461537850d6",
@@ -8178,7 +7660,7 @@
       ],
       "work_mode": "",
       "last_seen_at": "2026-12-04T19:33:35.479816+00:00",
-      "verified_at": "2026-12-08T00:14:43.944063+00:00"
+      "verified_at": "2026-12-11T04:02:23.400440+00:00"
     },
     {
       "id": "b995d4214ae56c7c",
@@ -8306,7 +7788,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "4d8636f027bacb32",
@@ -8954,7 +8436,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "80a22c9dc1b88f25",
@@ -9085,7 +8567,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "f7d65c279faad350",
@@ -9603,7 +9085,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "82eec113f11b5363",
@@ -9732,7 +9214,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "fecc9bc9327a9032",
@@ -9867,136 +9349,7 @@
         "redes"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
-    },
-    {
-      "id": "69d2ff4fc5b3776d",
-      "title": "NOC Engineer - Advanced english level/CISCO MERAKI",
-      "company": "Praxis",
-      "location": "Colômbia",
-      "salary": "",
-      "description": "",
-      "url": "https://co.linkedin.com/jobs/view/noc-engineer-advanced-english-level-cisco-meraki-at-praxis-4495194285",
-      "source": "LinkedIn",
-      "published_at": "2026-12-03",
-      "found_at": "2026-12-03T13:03:58.945560+00:00",
-      "score": 35,
-      "score_breakdown": {
-        "skills": 4,
-        "location": 0,
-        "level": 10,
-        "keywords": 6,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 0,
-        "title": 10,
-        "overseas": 0
-      },
-      "skills_match": [
-        "cisco",
-        "noc"
-      ],
-      "skills_gap": [
-        "3cx",
-        "active directory",
-        "algar",
-        "algar telecom",
-        "analise de logs",
-        "asterisk",
-        "atendimento tecnico",
-        "avaya",
-        "aws",
-        "azure",
-        "bgp",
-        "broadworks",
-        "call center",
-        "cdr",
-        "cloud",
-        "codec",
-        "codecs",
-        "comunicacoes unificadas",
-        "contact center",
-        "cybersecurity",
-        "digitro",
-        "dns",
-        "documentacao tecnica",
-        "e1",
-        "embratel",
-        "firewall",
-        "fortigate",
-        "freeswitch",
-        "g.711",
-        "g.729",
-        "gateway",
-        "gcp",
-        "genesys",
-        "grandstream",
-        "huawei",
-        "intelbras",
-        "ip pbx",
-        "isdn",
-        "khomp",
-        "leucotron",
-        "linux",
-        "mikrotik",
-        "nat",
-        "network",
-        "networking",
-        "nivel 2",
-        "olt",
-        "operadora",
-        "ordem de servico",
-        "pabx",
-        "pabx ip",
-        "qos",
-        "ramais",
-        "ramal",
-        "rede",
-        "redes",
-        "rtp",
-        "sbc",
-        "sd-wan",
-        "seguranca da informacao",
-        "session border controller",
-        "sip",
-        "sip trunk",
-        "sql server",
-        "srtp",
-        "stun",
-        "suporte nivel 2",
-        "suporte tecnico",
-        "teams",
-        "tim brasil",
-        "troubleshooting",
-        "turn",
-        "unified communications",
-        "ura",
-        "vlan",
-        "vmware",
-        "voip",
-        "vpn",
-        "webex",
-        "windows server",
-        "wireguard",
-        "wireshark",
-        "yealink",
-        "zoom phone"
-      ],
-      "fit_level": "baixo",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": null,
-      "valid_through": null,
-      "company_logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGE5CAqQ1PgSg/company-logo_100_100/B4EZpKL6k2HgAQ-/0/1762181229192/praxis_2_logo?e=2147483647&v=beta&t=lv8cC2-JXsKI_TwXHXquiplWWDhIu_mSUQuTTSUE4g0",
-      "is_overseas": true,
-      "latam_ok": true,
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [],
-      "work_mode": "onsite",
-      "last_seen_at": "2026-12-03T13:04:01.743693+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "982e5fbf08905339",
@@ -10124,7 +9477,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "cf04877b6c8848f3",
@@ -10641,7 +9994,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "61517932387600e8",
@@ -10903,7 +10256,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "4c71b010837d5bb0",
@@ -11034,7 +10387,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "820247b7f95b0420",
@@ -11296,7 +10649,7 @@
         "cloud"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "694b6375cad28dee",
@@ -11552,7 +10905,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "4be3107e7b892b77",
@@ -11814,7 +11167,7 @@
         "unified communications"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "566c5442cb2ef916",
@@ -12073,7 +11426,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "e1624f1d7e82107e",
@@ -12210,7 +11563,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "87926e93eeec7435",
@@ -12341,7 +11694,7 @@
         "redes"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "6f2bb0661363f00e",
@@ -12733,7 +12086,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "6e22754aaeaef483",
@@ -12862,7 +12215,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "ef0748ce96ee9a7f",
@@ -12991,7 +12344,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     },
     {
       "id": "ea7404482dc9f72d",
@@ -13123,14 +12476,273 @@
       ],
       "work_mode": "onsite",
       "last_seen_at": "2026-12-10T01:14:38.329296+00:00"
+    },
+    {
+      "id": "5169119a2e2a49e5",
+      "title": "Engenheiro(a) de Redes: LTE",
+      "company": "remopt",
+      "location": "Belo Horizonte e Região",
+      "salary": "",
+      "description": "Responsabilidades Monitorar e acompanhar o funcionamento da rede LTE; Realizar configurações básicas e diagnósticos técnicos; Interagir com o suporte (TAC/HQ) para resolução de problemas; Acompanhar incidentes e elaborar relatórios técnicos; Prestar suporte operacional ao cliente; Inglês intermediário. Requisitos Diferenciais : Experiência em ambientes de alta complexidade; Vivência com integração de novos equipamentos em redes existentes; Boa comunicação em inglês para interação com times técnicos e clientes. Benefícios Vale-transporte; Vale-refeição de R$46,20 o dia trabalhado; TotalPass; Plano de saúde; Plano odontológico. Show more Show less",
+      "url": "https://br.linkedin.com/jobs/view/engenheiro-a-de-redes-lte-at-remopt-4499779627",
+      "source": "LinkedIn",
+      "published_at": "2026-12-11",
+      "found_at": "2026-12-11T04:01:28.634602+00:00",
+      "score": 56,
+      "score_breakdown": {
+        "skills": 4,
+        "location": 20,
+        "level": 10,
+        "keywords": 6,
+        "salary": 5,
+        "target_company": 0,
+        "priority_skills": 1,
+        "title": 10,
+        "overseas": 0
+      },
+      "skills_match": [
+        "rede",
+        "redes"
+      ],
+      "skills_gap": [
+        "3cx",
+        "active directory",
+        "algar",
+        "algar telecom",
+        "analise de logs",
+        "asterisk",
+        "atendimento tecnico",
+        "avaya",
+        "aws",
+        "azure",
+        "bgp",
+        "broadworks",
+        "call center",
+        "cdr",
+        "cisco",
+        "cloud",
+        "codec",
+        "codecs",
+        "comunicacoes unificadas",
+        "contact center",
+        "cybersecurity",
+        "digitro",
+        "dns",
+        "documentacao tecnica",
+        "e1",
+        "embratel",
+        "firewall",
+        "fortigate",
+        "freeswitch",
+        "g.711",
+        "g.729",
+        "gateway",
+        "gcp",
+        "genesys",
+        "grandstream",
+        "huawei",
+        "intelbras",
+        "ip pbx",
+        "isdn",
+        "khomp",
+        "leucotron",
+        "linux",
+        "mikrotik",
+        "nat",
+        "network",
+        "networking",
+        "nivel 2",
+        "noc",
+        "olt",
+        "operadora",
+        "ordem de servico",
+        "pabx",
+        "pabx ip",
+        "qos",
+        "ramais",
+        "ramal",
+        "rtp",
+        "sbc",
+        "sd-wan",
+        "seguranca da informacao",
+        "session border controller",
+        "sip",
+        "sip trunk",
+        "sql server",
+        "srtp",
+        "stun",
+        "suporte nivel 2",
+        "suporte tecnico",
+        "teams",
+        "tim brasil",
+        "troubleshooting",
+        "turn",
+        "unified communications",
+        "ura",
+        "vlan",
+        "vmware",
+        "voip",
+        "vpn",
+        "webex",
+        "windows server",
+        "wireguard",
+        "wireshark",
+        "yealink",
+        "zoom phone"
+      ],
+      "fit_level": "medio",
+      "status": "nova",
+      "applied_at": null,
+      "cover_letter": null,
+      "contact_email": null,
+      "recruiter": null,
+      "valid_through": "2027-01-10T00:53:08.000Z",
+      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHvOJig2b-jag/company-logo_100_100/B4DZf9MFcyGYAQ-/0/1752299493562/remopt_logo?e=2147483647&v=beta&t=UPoMhSO2MorF1-VdvlqRfR_nMkPTci6lV0o_6-CMcAk",
+      "is_overseas": false,
+      "latam_ok": false,
+      "title_class": "core",
+      "target_company": false,
+      "priority_skills": [
+        "redes"
+      ],
+      "work_mode": "",
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
+    },
+    {
+      "id": "37f5373df539eb88",
+      "title": "Especialista em Telefonia e Mensageria",
+      "company": "Oliveira Ritzmann Advogados",
+      "location": "Blumenau, SC",
+      "salary": "",
+      "description": "",
+      "url": "https://br.linkedin.com/jobs/view/especialista-em-telefonia-e-mensageria-at-oliveira-ritzmann-advogados-4499274010",
+      "source": "LinkedIn",
+      "published_at": "2026-12-07",
+      "found_at": "2026-12-11T04:02:13.954934+00:00",
+      "score": 27,
+      "score_breakdown": {
+        "skills": 0,
+        "location": 0,
+        "level": 10,
+        "keywords": 2,
+        "salary": 5,
+        "target_company": 0,
+        "priority_skills": 0,
+        "title": 10,
+        "overseas": 0
+      },
+      "skills_match": [],
+      "skills_gap": [
+        "3cx",
+        "active directory",
+        "algar",
+        "algar telecom",
+        "analise de logs",
+        "asterisk",
+        "atendimento tecnico",
+        "avaya",
+        "aws",
+        "azure",
+        "bgp",
+        "broadworks",
+        "call center",
+        "cdr",
+        "cisco",
+        "cloud",
+        "codec",
+        "codecs",
+        "comunicacoes unificadas",
+        "contact center",
+        "cybersecurity",
+        "digitro",
+        "dns",
+        "documentacao tecnica",
+        "e1",
+        "embratel",
+        "firewall",
+        "fortigate",
+        "freeswitch",
+        "g.711",
+        "g.729",
+        "gateway",
+        "gcp",
+        "genesys",
+        "grandstream",
+        "huawei",
+        "intelbras",
+        "ip pbx",
+        "isdn",
+        "khomp",
+        "leucotron",
+        "linux",
+        "mikrotik",
+        "nat",
+        "network",
+        "networking",
+        "nivel 2",
+        "noc",
+        "olt",
+        "operadora",
+        "ordem de servico",
+        "pabx",
+        "pabx ip",
+        "qos",
+        "ramais",
+        "ramal",
+        "rede",
+        "redes",
+        "rtp",
+        "sbc",
+        "sd-wan",
+        "seguranca da informacao",
+        "session border controller",
+        "sip",
+        "sip trunk",
+        "sql server",
+        "srtp",
+        "stun",
+        "suporte nivel 2",
+        "suporte tecnico",
+        "teams",
+        "tim brasil",
+        "troubleshooting",
+        "turn",
+        "unified communications",
+        "ura",
+        "vlan",
+        "vmware",
+        "voip",
+        "vpn",
+        "webex",
+        "windows server",
+        "wireguard",
+        "wireshark",
+        "yealink",
+        "zoom phone"
+      ],
+      "fit_level": "baixo",
+      "status": "nova",
+      "applied_at": null,
+      "cover_letter": null,
+      "contact_email": null,
+      "recruiter": null,
+      "valid_through": null,
+      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQE2qsPjKfX3jQ/company-logo_100_100/B4DaDEEmN4HsAM-/0/1789995934987/oliveiraritzmannadvogados_logo?e=2147483647&v=beta&t=VXstLfkFW3owrVC6wB4t3JTfi9tABXpHL-Fz2P8KNe4",
+      "is_overseas": true,
+      "latam_ok": true,
+      "title_class": "core",
+      "target_company": false,
+      "priority_skills": [],
+      "work_mode": "onsite",
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
     }
   ],
-  "last_updated": "2026-12-10T01:14:41.375000+00:00",
+  "last_updated": "2026-12-11T04:02:26.087057+00:00",
   "stats": {
-    "total": 100,
+    "total": 97,
     "alto_fit": 8,
-    "medio_fit": 17,
-    "baixo_fit": 75,
+    "medio_fit": 18,
+    "baixo_fit": 71,
     "enviadas": 1
   }
 }
