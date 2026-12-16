@@ -129,7 +129,7 @@
         "networking"
       ],
       "last_seen_at": "2026-09-29T16:44:28.439665+00:00",
-      "verified_at": "2026-12-11T04:02:23.400440+00:00",
+      "verified_at": "2026-12-16T20:08:24.531201+00:00",
       "work_mode": "remote"
     },
     {
@@ -3821,7 +3821,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "adb3f025ff0fb62e",
@@ -4486,7 +4486,7 @@
       "priority_skills": [],
       "work_mode": "onsite",
       "last_seen_at": "2026-12-03T13:04:01.743693+00:00",
-      "verified_at": "2026-12-11T04:02:23.400440+00:00"
+      "verified_at": "2026-12-16T20:08:24.531201+00:00"
     },
     {
       "id": "202a1f9950b4cd59",
@@ -4884,7 +4884,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00",
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00",
       "verified_at": "2026-12-15T08:10:30.117739+00:00"
     },
     {
@@ -5676,7 +5676,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "2647329ab0d744d4",
@@ -6333,7 +6333,7 @@
       "target_company": true,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "32dfaedb899df30d",
@@ -6995,7 +6995,7 @@
         "sd-wan"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "51b46461537850d6",
@@ -8552,7 +8552,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "fecc9bc9327a9032",
@@ -8687,7 +8687,7 @@
         "redes"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "982e5fbf08905339",
@@ -8815,7 +8815,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "28389f72cc5e395e",
@@ -9075,7 +9075,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "3346052889d2db89",
@@ -9206,7 +9206,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "4c71b010837d5bb0",
@@ -9327,7 +9327,7 @@
       "cover_letter": null,
       "contact_email": null,
       "recruiter": null,
-      "valid_through": null,
+      "valid_through": "2027-01-02T22:32:59.000Z",
       "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEYl-E6odacMA/company-logo_100_100/company-logo_100_100/0/1688547764067/atos_logo?e=2147483647&v=beta&t=6OaDBPDrDtTvZlbSVQ19X1GSArzmZlg2DLGU7oFpr_Y",
       "is_overseas": true,
       "latam_ok": true,
@@ -9337,7 +9337,8 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00",
+      "verified_at": "2026-12-16T20:08:24.531201+00:00"
     },
     {
       "id": "92c11bbed3badae9",
@@ -10252,7 +10253,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "87926e93eeec7435",
@@ -10383,7 +10384,8 @@
         "redes"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-11T04:02:23.391083+00:00"
+      "last_seen_at": "2026-12-11T04:02:23.391083+00:00",
+      "verified_at": "2026-12-16T20:08:24.531201+00:00"
     },
     {
       "id": "6f2bb0661363f00e",
@@ -10906,7 +10908,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "ef0748ce96ee9a7f",
@@ -11035,7 +11037,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "ea7404482dc9f72d",
@@ -11556,7 +11558,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "dd0d07017d1c1617",
@@ -11816,7 +11818,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "latam",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "a9d9f5228dbad598",
@@ -12073,7 +12075,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "d6c1537dc7fcd6eb",
@@ -12204,7 +12206,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "f182032f64d64187",
@@ -12859,7 +12861,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     },
     {
       "id": "6acb475b6b0e8b22",
@@ -12988,15 +12990,144 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
+    },
+    {
+      "id": "84d978de50e38a9a",
+      "title": "Telecom SIP Engineer",
+      "company": "MMDSmart",
+      "location": "Arménia",
+      "salary": "",
+      "description": "",
+      "url": "https://am.linkedin.com/jobs/view/telecom-sip-engineer-at-mmdsmart-4503087020",
+      "source": "LinkedIn",
+      "published_at": "2026-12-16",
+      "found_at": "2026-12-16T20:07:53.641360+00:00",
+      "score": 32,
+      "score_breakdown": {
+        "skills": 3,
+        "location": 0,
+        "level": 10,
+        "keywords": 4,
+        "salary": 5,
+        "target_company": 0,
+        "priority_skills": 0,
+        "title": 10,
+        "overseas": 0
+      },
+      "skills_match": [
+        "sip"
+      ],
+      "skills_gap": [
+        "3cx",
+        "active directory",
+        "algar",
+        "algar telecom",
+        "analise de logs",
+        "asterisk",
+        "atendimento tecnico",
+        "avaya",
+        "aws",
+        "azure",
+        "bgp",
+        "broadworks",
+        "call center",
+        "cdr",
+        "cisco",
+        "cloud",
+        "codec",
+        "codecs",
+        "comunicacoes unificadas",
+        "contact center",
+        "cybersecurity",
+        "digitro",
+        "dns",
+        "documentacao tecnica",
+        "e1",
+        "embratel",
+        "firewall",
+        "fortigate",
+        "freeswitch",
+        "g.711",
+        "g.729",
+        "gateway",
+        "gcp",
+        "genesys",
+        "grandstream",
+        "huawei",
+        "intelbras",
+        "ip pbx",
+        "isdn",
+        "khomp",
+        "leucotron",
+        "linux",
+        "mikrotik",
+        "nat",
+        "network",
+        "networking",
+        "nivel 2",
+        "noc",
+        "olt",
+        "operadora",
+        "ordem de servico",
+        "pabx",
+        "pabx ip",
+        "qos",
+        "ramais",
+        "ramal",
+        "rede",
+        "redes",
+        "rtp",
+        "sbc",
+        "sd-wan",
+        "seguranca da informacao",
+        "session border controller",
+        "sip trunk",
+        "sql server",
+        "srtp",
+        "stun",
+        "suporte nivel 2",
+        "suporte tecnico",
+        "teams",
+        "tim brasil",
+        "troubleshooting",
+        "turn",
+        "unified communications",
+        "ura",
+        "vlan",
+        "vmware",
+        "voip",
+        "vpn",
+        "webex",
+        "windows server",
+        "wireguard",
+        "wireshark",
+        "yealink",
+        "zoom phone"
+      ],
+      "fit_level": "baixo",
+      "status": "nova",
+      "applied_at": null,
+      "cover_letter": null,
+      "contact_email": null,
+      "recruiter": null,
+      "valid_through": null,
+      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHSGjRLvN0MmA/company-logo_100_100/B4DZwosTwLJIAQ-/0/1770209230466/mmdsmart_logo?e=2147483647&v=beta&t=PespEow6JbYxWPAAYU4lbB_ha3kuTISENzB-OcAUw3s",
+      "is_overseas": true,
+      "latam_ok": false,
+      "title_class": "core",
+      "target_company": false,
+      "priority_skills": [],
+      "work_mode": "onsite",
+      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
     }
   ],
-  "last_updated": "2026-12-16T04:56:41.220066+00:00",
+  "last_updated": "2026-12-16T20:08:26.063754+00:00",
   "stats": {
-    "total": 99,
+    "total": 100,
     "alto_fit": 8,
     "medio_fit": 18,
-    "baixo_fit": 73,
+    "baixo_fit": 74,
     "enviadas": 1
   }
 }
