@@ -637,34 +637,6 @@
       "outreach_source": "groq"
     },
     {
-      "id": "2190a3e777bdff19",
-      "name": "Juliana Garcia",
-      "profile_url": "https://br.linkedin.com/in/julianamgarcia",
-      "headline": "",
-      "is_recruiter": false,
-      "country": "BR",
-      "companies": [
-        "Ápice Tecnologia"
-      ],
-      "jobs": [
-        {
-          "id": "92a82cab57a4f539",
-          "title": "Analista Service Desk N2",
-          "company": "Ápice Tecnologia",
-          "url": "https://br.linkedin.com/jobs/view/analista-service-desk-n2-at-%C3%A1pice-tecnologia-4488551908",
-          "score": 70,
-          "fit_level": "alto",
-          "found_at": "2026-11-16T20:45:26.766331+00:00"
-        }
-      ],
-      "first_seen": "2026-11-16T20:47:18.339335+00:00",
-      "last_seen": "2026-11-16T20:47:18.339335+00:00",
-      "message": "Juliana, a oportunidade de Analista Service Desk N2 me chamou atenção porque trabalho com diagnóstico de problemas de áudio e registro SIP, além de atender incidentes críticos em ambientes de missão crítica. Posso enviar meu currículo?",
-      "priority": 33,
-      "invite_note": "Oi Juliana, vi a vaga de Analista Service Desk N2 na Ápice Tecnologia e achei que minha experiência com suporte técnico de incidentes críticos e análise de logs SIP/RTP poderia ser útil. Vamos conectar?",
-      "outreach_source": "groq"
-    },
-    {
       "id": "ba36a35d7e39b130",
       "name": "Maria Alice F. Santos",
       "profile_url": "https://br.linkedin.com/in/mariaalicefsantos",
@@ -728,6 +700,34 @@
       "priority": 30,
       "invite_note": "Oi Nataliia! Vi sua vaga de IP Telephony Engineer (VoIP Engineer) na ABCommunication. Sou Analista de Telecomunicações há 5 anos e hoje cuido de SIP/VoIP, BroadWorks e troubleshooting de SBCs em ambiente de missão crítica. Gostaria de me conectar.",
       "outreach_source": "fallback"
+    },
+    {
+      "id": "2190a3e777bdff19",
+      "name": "Juliana Garcia",
+      "profile_url": "https://br.linkedin.com/in/julianamgarcia",
+      "headline": "",
+      "is_recruiter": false,
+      "country": "BR",
+      "companies": [
+        "Ápice Tecnologia"
+      ],
+      "jobs": [
+        {
+          "id": "92a82cab57a4f539",
+          "title": "Analista Service Desk N2",
+          "company": "Ápice Tecnologia",
+          "url": "https://br.linkedin.com/jobs/view/analista-service-desk-n2-at-%C3%A1pice-tecnologia-4488551908",
+          "score": 70,
+          "fit_level": "alto",
+          "found_at": "2026-11-16T20:45:26.766331+00:00"
+        }
+      ],
+      "first_seen": "2026-11-16T20:47:18.339335+00:00",
+      "last_seen": "2026-11-16T20:47:18.339335+00:00",
+      "message": "Juliana, a oportunidade de Analista Service Desk N2 me chamou atenção porque trabalho com diagnóstico de problemas de áudio e registro SIP, além de atender incidentes críticos em ambientes de missão crítica. Posso enviar meu currículo?",
+      "priority": 27,
+      "invite_note": "Oi Juliana, vi a vaga de Analista Service Desk N2 na Ápice Tecnologia e achei que minha experiência com suporte técnico de incidentes críticos e análise de logs SIP/RTP poderia ser útil. Vamos conectar?",
+      "outreach_source": "groq"
     },
     {
       "id": "c36f69eb878ae132",
@@ -936,5 +936,5 @@
       "outreach_source": "groq"
     }
   ],
-  "last_updated": "2026-12-17T17:02:43.543199+00:00"
+  "last_updated": "2026-12-18T16:36:08.529871+00:00"
 }

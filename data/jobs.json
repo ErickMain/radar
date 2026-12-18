@@ -260,7 +260,7 @@
         "network"
       ],
       "last_seen_at": "2026-09-13T07:33:26.441400+00:00",
-      "verified_at": "2026-12-12T03:54:46.982465+00:00",
+      "verified_at": "2026-12-18T16:36:08.531324+00:00",
       "work_mode": "onsite"
     },
     {
@@ -525,7 +525,7 @@
         "sd-wan"
       ],
       "last_seen_at": "2026-10-06T17:02:19.103324+00:00",
-      "verified_at": "2026-12-15T08:10:30.117739+00:00",
+      "verified_at": "2026-12-18T16:36:08.531324+00:00",
       "work_mode": ""
     },
     {
@@ -657,7 +657,7 @@
         "sd-wan"
       ],
       "last_seen_at": "2026-11-16T20:47:18.306761+00:00",
-      "verified_at": "2026-12-15T08:10:30.117739+00:00",
+      "verified_at": "2026-12-18T16:36:08.531324+00:00",
       "work_mode": ""
     },
     {
@@ -919,7 +919,7 @@
         "redes"
       ],
       "last_seen_at": "2026-10-22T15:47:08.625121+00:00",
-      "verified_at": "2026-12-15T08:10:30.117739+00:00",
+      "verified_at": "2026-12-18T16:36:08.531324+00:00",
       "work_mode": ""
     },
     {
@@ -1051,7 +1051,7 @@
       ],
       "last_seen_at": "2026-10-29T17:15:28.731757+00:00",
       "work_mode": "",
-      "verified_at": "2026-12-15T08:10:30.117739+00:00"
+      "verified_at": "2026-12-18T16:36:08.531324+00:00"
     },
     {
       "id": "1492fc5e208eb4c0",
@@ -1703,7 +1703,7 @@
       "priority_skills": [
         "unified communications"
       ],
-      "last_seen_at": "2026-11-23T22:21:42.334280+00:00",
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00",
       "work_mode": "onsite",
       "verified_at": "2026-12-10T01:14:38.354373+00:00"
     },
@@ -1833,7 +1833,7 @@
       "priority_skills": [],
       "last_seen_at": "2026-11-17T19:31:51.763938+00:00",
       "work_mode": "",
-      "verified_at": "2026-12-08T22:12:08.514305+00:00"
+      "verified_at": "2026-12-18T16:36:08.531324+00:00"
     },
     {
       "id": "676bd25bdd2f3603",
@@ -1966,7 +1966,7 @@
       ],
       "work_mode": "onsite",
       "last_seen_at": "2026-10-27T16:09:52.862435+00:00",
-      "verified_at": "2026-12-08T22:12:08.514305+00:00"
+      "verified_at": "2026-12-18T16:36:08.531324+00:00"
     },
     {
       "id": "a90e0e0dc5ac03bb",
@@ -2364,7 +2364,7 @@
       ],
       "work_mode": "onsite",
       "last_seen_at": "2026-11-26T19:58:14.792917+00:00",
-      "verified_at": "2026-12-08T22:12:08.514305+00:00"
+      "verified_at": "2026-12-18T16:36:08.531324+00:00"
     },
     {
       "id": "dd55cc5a82a4e9f7",
@@ -2760,7 +2760,7 @@
       ],
       "work_mode": "onsite",
       "last_seen_at": "2026-12-03T13:04:01.743693+00:00",
-      "verified_at": "2026-12-10T01:14:38.354373+00:00"
+      "verified_at": "2026-12-18T16:36:08.531324+00:00"
     },
     {
       "id": "9cd51f8c0dca6de0",
@@ -2893,7 +2893,7 @@
       ],
       "work_mode": "onsite",
       "last_seen_at": "2026-11-20T18:57:38.846609+00:00",
-      "verified_at": "2026-12-10T01:14:38.354373+00:00"
+      "verified_at": "2026-12-18T16:36:08.531324+00:00"
     },
     {
       "id": "70ecaa805b632f80",
@@ -3293,142 +3293,6 @@
       "verified_at": "2026-12-15T08:10:30.117739+00:00"
     },
     {
-      "id": "a36034fec3e648e2",
-      "title": "Policy and Charging Network",
-      "company": "Capgemini Engineering",
-      "location": "Bogota, D.C., Distrito Capital de Bogotá - Departamento, Colômbia",
-      "salary": "",
-      "description": "At Capgemini Engineering, the world leader in engineering services, we bring together a global team of engineers, scientists, and architects to help the world’s most innovative companies unleash their potential. From autonomous cars to life-saving robots, our digital and software technology experts think outside the box as they provide unique R&D and engineering services across all industries. Join us for a career full of opportunities. Where you can make a difference. Where no two days are the same. Job Description At Capgemini Engineering, the world leader in engineering services, we bring together a global team of engineers, scientists, and architects to help the world’s most innovative companies unleash their potential. From autonomous cars to life-saving robots, our digital and software technology experts think outside the box as they provide unique R&D and engineering services across all industries. Join us for a career full of opportunities. Where you can make a difference. Where no two days are the same. YOUR ROLE Join our Telecommunications team to deliver end-to-end Policy solutions, covering architecture, integration, validation, migration, and customer acceptance. Design high-level and low-level architectures, including IP and network design, analyze requirements, and define product-level implementations. Prepare CIQ documentation, use cases, and technical designs aligned with SoW and 3GPP standards, and develop and validate policy rules. Execute software installation, configuration, integration, and validation activities, including customer acceptance testing and Go-Live activities. Lead the migration of traffic, data, and subscribers, providing troubleshooting, tracing, and monitoring support. Drive automation initiatives and scripting activities. Perform technical risk assessments and tracking reports. YOUR PROFILE Bachelor's degree in Computer Science or a related field, with a minimum of 3 years of relevant experience in Telecom/IP domains and advanced knowledge of 2G/3G/4G/5G networks and call flows. Experience with PCRF and/or NPC is mandatory, preferably with Nokia products, combined with experience in VNF/CNF, cloud, virtualization, and container technologies. Knowledge of Policy solutions including PCRF, 5780 DSC, SPS-P, and NPC; OSS/BSS frameworks; VoLTE, IMS, payment system integration; and 3GPP and ETSI standards. Experience with Unix/Linux, Aerospike, MariaDB, Oracle, SQL, TCP/IP, Wireshark, and protocols including Diameter (Gx, Rx, Sy), HTTP2, SIP, Sigtran, SOAP/XML, REST, and SNMP; scripting knowledge in Shell, Perl, Python, and Ansible. Experience with CBIS/CBAM, NCS/NCOM, VMware, OpenStack, and OpenShift, along with advanced English proficiency and strong communication, documentation, stakeholder-management, analytical, problem-solving, leadership, teamwork, and customer-facing skills. What You'll Love About Capgemini Access continuous learning through internal academies, certifications, and mentorship. Work on meani",
-      "url": "https://co.linkedin.com/jobs/view/policy-and-charging-network-at-capgemini-engineering-4491756598",
-      "source": "LinkedIn",
-      "published_at": "2026-11-17",
-      "found_at": "2026-11-18T19:14:35.889618+00:00",
-      "score": 49,
-      "score_breakdown": {
-        "skills": 16,
-        "location": 0,
-        "level": 10,
-        "keywords": 10,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 2,
-        "title": 10,
-        "overseas": 0
-      },
-      "skills_match": [
-        "cloud",
-        "linux",
-        "network",
-        "sip",
-        "troubleshooting",
-        "vmware",
-        "wireshark"
-      ],
-      "skills_gap": [
-        "3cx",
-        "active directory",
-        "algar",
-        "algar telecom",
-        "analise de logs",
-        "asterisk",
-        "atendimento tecnico",
-        "avaya",
-        "aws",
-        "azure",
-        "bgp",
-        "broadworks",
-        "call center",
-        "cdr",
-        "cisco",
-        "codec",
-        "codecs",
-        "comunicacoes unificadas",
-        "contact center",
-        "cybersecurity",
-        "digitro",
-        "dns",
-        "documentacao tecnica",
-        "e1",
-        "embratel",
-        "firewall",
-        "fortigate",
-        "freeswitch",
-        "g.711",
-        "g.729",
-        "gateway",
-        "gcp",
-        "genesys",
-        "grandstream",
-        "huawei",
-        "intelbras",
-        "ip pbx",
-        "isdn",
-        "khomp",
-        "leucotron",
-        "mikrotik",
-        "nat",
-        "networking",
-        "nivel 2",
-        "noc",
-        "olt",
-        "operadora",
-        "ordem de servico",
-        "pabx",
-        "pabx ip",
-        "qos",
-        "ramais",
-        "ramal",
-        "rede",
-        "redes",
-        "rtp",
-        "sbc",
-        "sd-wan",
-        "seguranca da informacao",
-        "session border controller",
-        "sip trunk",
-        "sql server",
-        "srtp",
-        "stun",
-        "suporte nivel 2",
-        "suporte tecnico",
-        "teams",
-        "tim brasil",
-        "turn",
-        "unified communications",
-        "ura",
-        "vlan",
-        "voip",
-        "vpn",
-        "webex",
-        "windows server",
-        "wireguard",
-        "yealink",
-        "zoom phone"
-      ],
-      "fit_level": "baixo",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": {
-        "name": "Nicoll Oviedo",
-        "profile_url": "https://co.linkedin.com/in/nicoll-oviedo",
-        "headline": "Organizacional & Clinical psychologist | IT Sourcing | Human Resources | Bilingual | Head hunting | Fintech | talent acquisition| Tech knowledge | HR…"
-      },
-      "valid_through": "2026-12-17T23:13:45.000Z",
-      "company_logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF65j53YY6XWA/company-logo_100_100/B4EZqB8jt5GUAQ-/0/1763116728049/capgemini_engineering_logo?e=2147483647&v=beta&t=mL00_jBY2TJhTyB4Ge-jt1Ln1UO7kKZyip6Ro_t8JiM",
-      "is_overseas": true,
-      "latam_ok": true,
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [
-        "cloud",
-        "network"
-      ],
-      "work_mode": "onsite",
-      "last_seen_at": "2026-12-17T17:02:43.531292+00:00"
-    },
-    {
       "id": "407a9b6f2042ff98",
       "title": "[Banco de Talentos] Operador de Suporte - NOC | Diurno - 12x36",
       "company": "IT-ONE",
@@ -3688,7 +3552,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "3a1c74cd0d9674a7",
@@ -4092,7 +3956,7 @@
         "networking"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "2c4f2860c6848c06",
@@ -5021,7 +4885,7 @@
       ],
       "work_mode": "onsite",
       "last_seen_at": "2026-12-02T08:24:20.445898+00:00",
-      "verified_at": "2026-12-10T01:14:38.354373+00:00"
+      "verified_at": "2026-12-18T16:36:08.531324+00:00"
     },
     {
       "id": "5c9b6c8cb550c856",
@@ -5413,7 +5277,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-17T17:02:43.531292+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "2647329ab0d744d4",
@@ -5545,7 +5409,7 @@
       ],
       "work_mode": "",
       "last_seen_at": "2026-11-27T19:46:47.606828+00:00",
-      "verified_at": "2026-12-10T01:14:38.354373+00:00"
+      "verified_at": "2026-12-18T16:36:08.531324+00:00"
     },
     {
       "id": "7cafb85fe322441b",
@@ -6070,7 +5934,7 @@
       "target_company": true,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-17T17:02:43.531292+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "32dfaedb899df30d",
@@ -6203,138 +6067,7 @@
       ],
       "work_mode": "",
       "last_seen_at": "2026-11-27T19:46:47.606828+00:00",
-      "verified_at": "2026-12-10T01:14:38.354373+00:00"
-    },
-    {
-      "id": "1581a4f46fe02fcc",
-      "title": "Network Operation Centre Engineer - Officer - Network Infrastructure & Operations - IT (Shift Rotations)",
-      "company": "Hong Kong Exchanges and Clearing Limited (HKEX)",
-      "location": "Hong Kong, RAE Hong Kong",
-      "salary": "",
-      "description": "Company Introduction: We’re home to Asia's most dynamic and vibrant capital markets. Connecting capital, ideas, inspiration and innovation for deeper, more diverse and liquid global capital markets; providing greater choice and opportunity for our customers, each and every day. HKEX is a purpose-driven company. Our commitment to the long-term development of our business and our markets is articulated in our purpose: \"To Connect, Promote and Progress our Markets and the Communities they support for the prosperity of all.\" Job Summary: The NOC Network Operations Engineer is responsible for monitoring, maintaining, and supporting the organization’s network infrastructure to ensure high availability, optimal performance, and rapid incident response. This role operates within a 24×7 Network Operations Center (NOC) environment and plays a key part in safeguarding production stability, resolving network incidents, and coordinating with internal teams and external service providers. Job Duties: Job Responsibilities: Network Monitoring & Incident Response Monitor network infrastructure, WAN/LAN links, firewalls, load balancers, and data center equipment using NMS/monitoring tools. Detect, analyze, and respond to network alerts and performance anomalies. Troubleshoot and resolve L1/L2 network issues within agreed SLAs. Perform initial diagnosis and escalate to L3 engineering teams when required. Maintain detailed incident records and ensure timely communication to stakeholders. To collaborate with network service providers and other parties on production support Work in shift rotations (24×7 operations). Operations & Maintenance Conduct routine health checks on network devices and critical circuits. Support planned maintenance activities, including network upgrades, patching, and configuration changes. Assist in managing network assets, documentation updates, and configuration archives. Collaborate with vendors/telcos to resolve circuit or hardware issues. Service Management Handle ServiceNow incidents, requests, and change tickets in accordance with ITIL processes. Participate in root cause investigations and assist in producing post-incident reports. Security & Compliance Monitor and respond to security-related network events in coordination with the security team. Ensure adherence to governance, compliance, and change control standards. Support audit exercises and maintain evidence for control checkpoints. Continuous Improvement Recommend enhancements to monitoring dashboards, alert thresholds, and operational workflows. Contribute to automation initiatives to reduce manual operational tasks. Participate in knowledge sharing and develop procedural runbooks. To adopt tools and systems, such as JIRA, Confluence to enhance operation tasks and productivity Job Requirements: Education & Professional Experience Degree in Computer Science, Information Technology, or related discipline. 2–5 years of experience in network operations, NOC environment, or L1/L2 su",
-      "url": "https://hk.linkedin.com/jobs/view/network-operation-centre-engineer-officer-network-infrastructure-operations-it-shift-rotations-at-hong-kong-exchanges-and-clearing-limited-hkex-4490846864",
-      "source": "LinkedIn",
-      "published_at": "2026-11-18",
-      "found_at": "2026-11-26T19:57:45.878577+00:00",
-      "score": 42,
-      "score_breakdown": {
-        "skills": 6,
-        "location": 0,
-        "level": 10,
-        "keywords": 10,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 1,
-        "title": 10,
-        "overseas": 0
-      },
-      "skills_match": [
-        "network",
-        "noc",
-        "teams"
-      ],
-      "skills_gap": [
-        "3cx",
-        "active directory",
-        "algar",
-        "algar telecom",
-        "analise de logs",
-        "asterisk",
-        "atendimento tecnico",
-        "avaya",
-        "aws",
-        "azure",
-        "bgp",
-        "broadworks",
-        "call center",
-        "cdr",
-        "cisco",
-        "cloud",
-        "codec",
-        "codecs",
-        "comunicacoes unificadas",
-        "contact center",
-        "cybersecurity",
-        "digitro",
-        "dns",
-        "documentacao tecnica",
-        "e1",
-        "embratel",
-        "firewall",
-        "fortigate",
-        "freeswitch",
-        "g.711",
-        "g.729",
-        "gateway",
-        "gcp",
-        "genesys",
-        "grandstream",
-        "huawei",
-        "intelbras",
-        "ip pbx",
-        "isdn",
-        "khomp",
-        "leucotron",
-        "linux",
-        "mikrotik",
-        "nat",
-        "networking",
-        "nivel 2",
-        "olt",
-        "operadora",
-        "ordem de servico",
-        "pabx",
-        "pabx ip",
-        "qos",
-        "ramais",
-        "ramal",
-        "rede",
-        "redes",
-        "rtp",
-        "sbc",
-        "sd-wan",
-        "seguranca da informacao",
-        "session border controller",
-        "sip",
-        "sip trunk",
-        "sql server",
-        "srtp",
-        "stun",
-        "suporte nivel 2",
-        "suporte tecnico",
-        "tim brasil",
-        "troubleshooting",
-        "turn",
-        "unified communications",
-        "ura",
-        "vlan",
-        "vmware",
-        "voip",
-        "vpn",
-        "webex",
-        "windows server",
-        "wireguard",
-        "wireshark",
-        "yealink",
-        "zoom phone"
-      ],
-      "fit_level": "baixo",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": null,
-      "valid_through": "2026-12-18T06:25:21.000Z",
-      "company_logo": "https://media.licdn.com/dms/image/v2/D560BAQF88DClMNCucQ/company-logo_100_100/B56aDBlDOZG0AI-/0/1789954110601/hkex_logo?e=2147483647&v=beta&t=PBuOUdxuF07fZnkTtupxj2rOIyHKVwVS_c--44CAotE",
-      "is_overseas": true,
-      "latam_ok": false,
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [
-        "network"
-      ],
-      "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "verified_at": "2026-12-18T16:36:08.531324+00:00"
     },
     {
       "id": "90f912e9252ae9d1",
@@ -6732,7 +6465,7 @@
         "sd-wan"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "51b46461537850d6",
@@ -6864,7 +6597,7 @@
       ],
       "work_mode": "",
       "last_seen_at": "2026-12-04T19:33:35.479816+00:00",
-      "verified_at": "2026-12-15T08:10:30.117739+00:00"
+      "verified_at": "2026-12-18T16:36:08.531324+00:00"
     },
     {
       "id": "b995d4214ae56c7c",
@@ -7510,7 +7243,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "80a22c9dc1b88f25",
@@ -8160,7 +7893,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "82eec113f11b5363",
@@ -8289,7 +8022,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "fecc9bc9327a9032",
@@ -8424,7 +8157,7 @@
         "redes"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "982e5fbf08905339",
@@ -8552,7 +8285,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-17T17:02:43.531292+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "28389f72cc5e395e",
@@ -8684,7 +8417,7 @@
       ],
       "work_mode": "onsite",
       "last_seen_at": "2026-12-04T19:33:35.479816+00:00",
-      "verified_at": "2026-12-12T03:54:46.982465+00:00"
+      "verified_at": "2026-12-18T16:36:08.531324+00:00"
     },
     {
       "id": "e5bed16af4480e00",
@@ -8812,7 +8545,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "3346052889d2db89",
@@ -8943,7 +8676,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "4c71b010837d5bb0",
@@ -9196,7 +8929,7 @@
       "cover_letter": null,
       "contact_email": null,
       "recruiter": null,
-      "valid_through": null,
+      "valid_through": "2026-12-28T12:54:11.000Z",
       "company_logo": "https://media.licdn.com/dms/image/v2/C4D0BAQFOy6dzb7ZxHQ/company-logo_100_100/company-logo_100_100/0/1631326999577?e=2147483647&v=beta&t=NN1OUP996my5vDNLbCc3pnhEmHvCd_oH3kPqw6gK-Aw",
       "is_overseas": false,
       "latam_ok": false,
@@ -9206,7 +8939,8 @@
         "cloud"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-15T08:10:30.111722+00:00"
+      "last_seen_at": "2026-12-15T08:10:30.111722+00:00",
+      "verified_at": "2026-12-18T16:36:08.531324+00:00"
     },
     {
       "id": "694b6375cad28dee",
@@ -9722,7 +9456,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "",
-      "last_seen_at": "2026-12-17T17:02:43.531292+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "49b1b087018afad6",
@@ -9990,7 +9724,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "87926e93eeec7435",
@@ -10121,7 +9855,7 @@
         "redes"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-11T04:02:23.391083+00:00",
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00",
       "verified_at": "2026-12-16T20:08:24.531201+00:00"
     },
     {
@@ -10516,7 +10250,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "6e22754aaeaef483",
@@ -10645,7 +10379,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "ef0748ce96ee9a7f",
@@ -10774,7 +10508,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "ea7404482dc9f72d",
@@ -11165,7 +10899,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "17390845cdc0c83b",
@@ -11296,7 +11030,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-17T17:02:43.531292+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "dd0d07017d1c1617",
@@ -11556,7 +11290,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "latam",
-      "last_seen_at": "2026-12-17T17:02:43.531292+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "a9d9f5228dbad598",
@@ -11944,7 +11678,7 @@
         "redes"
       ],
       "work_mode": "",
-      "last_seen_at": "2026-12-17T17:02:43.531292+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "f182032f64d64187",
@@ -12468,7 +12202,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T04:56:38.767071+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "815da02a478fc3af",
@@ -12599,7 +12333,7 @@
         "network"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "6acb475b6b0e8b22",
@@ -12728,7 +12462,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-16T20:08:24.525336+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "84d978de50e38a9a",
@@ -12857,7 +12591,7 @@
       "target_company": false,
       "priority_skills": [],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-17T17:02:43.531292+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     },
     {
       "id": "0dc42d01fac98abe",
@@ -13380,15 +13114,540 @@
         "unified communications"
       ],
       "work_mode": "onsite",
-      "last_seen_at": "2026-12-17T17:02:43.531292+00:00"
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
+    },
+    {
+      "id": "6fcf6ebbd508ec94",
+      "title": "Associate Consultant - Unified Communications",
+      "company": "SoftwareOne",
+      "location": "Gurgaon, Harianá, Índia",
+      "salary": "",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/associate-consultant-unified-communications-at-softwareone-4495947580",
+      "source": "LinkedIn",
+      "published_at": "2026-11-30",
+      "found_at": "2026-12-18T16:35:32.803988+00:00",
+      "score": 30,
+      "score_breakdown": {
+        "skills": 2,
+        "location": 0,
+        "level": 10,
+        "keywords": 2,
+        "salary": 5,
+        "target_company": 0,
+        "priority_skills": 1,
+        "title": 10,
+        "overseas": 0
+      },
+      "skills_match": [
+        "unified communications"
+      ],
+      "skills_gap": [
+        "3cx",
+        "active directory",
+        "algar",
+        "algar telecom",
+        "analise de logs",
+        "asterisk",
+        "atendimento tecnico",
+        "avaya",
+        "aws",
+        "azure",
+        "bgp",
+        "broadworks",
+        "call center",
+        "cdr",
+        "cisco",
+        "cloud",
+        "codec",
+        "codecs",
+        "comunicacoes unificadas",
+        "contact center",
+        "cybersecurity",
+        "digitro",
+        "dns",
+        "documentacao tecnica",
+        "e1",
+        "embratel",
+        "firewall",
+        "fortigate",
+        "freeswitch",
+        "g.711",
+        "g.729",
+        "gateway",
+        "gcp",
+        "genesys",
+        "grandstream",
+        "huawei",
+        "intelbras",
+        "ip pbx",
+        "isdn",
+        "khomp",
+        "leucotron",
+        "linux",
+        "mikrotik",
+        "nat",
+        "network",
+        "networking",
+        "nivel 2",
+        "noc",
+        "olt",
+        "operadora",
+        "ordem de servico",
+        "pabx",
+        "pabx ip",
+        "qos",
+        "ramais",
+        "ramal",
+        "rede",
+        "redes",
+        "rtp",
+        "sbc",
+        "sd-wan",
+        "seguranca da informacao",
+        "session border controller",
+        "sip",
+        "sip trunk",
+        "sql server",
+        "srtp",
+        "stun",
+        "suporte nivel 2",
+        "suporte tecnico",
+        "teams",
+        "tim brasil",
+        "troubleshooting",
+        "turn",
+        "ura",
+        "vlan",
+        "vmware",
+        "voip",
+        "vpn",
+        "webex",
+        "windows server",
+        "wireguard",
+        "wireshark",
+        "yealink",
+        "zoom phone"
+      ],
+      "fit_level": "baixo",
+      "status": "nova",
+      "applied_at": null,
+      "cover_letter": null,
+      "contact_email": null,
+      "recruiter": null,
+      "valid_through": null,
+      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEhL6atpUXREA/company-logo_100_100/B4DZ8aoQrRI0AI-/0/1782858189730/softwareone_logo?e=2147483647&v=beta&t=FYMXxICEcFi236h1qNdxRHJZkLm62yN4DiUXyQ1SnLM",
+      "is_overseas": true,
+      "latam_ok": false,
+      "title_class": "core",
+      "target_company": false,
+      "priority_skills": [
+        "unified communications"
+      ],
+      "work_mode": "onsite",
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
+    },
+    {
+      "id": "c4f6d00a6b8933e9",
+      "title": "Network Operations Center Engineer",
+      "company": "LGA Telecom Pte Ltd",
+      "location": "Cingapura",
+      "salary": "",
+      "description": "",
+      "url": "https://sg.linkedin.com/jobs/view/network-operations-center-engineer-at-lga-telecom-pte-ltd-4502910623",
+      "source": "LinkedIn",
+      "published_at": "2026-12-18",
+      "found_at": "2026-12-18T16:35:37.935506+00:00",
+      "score": 34,
+      "score_breakdown": {
+        "skills": 2,
+        "location": 0,
+        "level": 10,
+        "keywords": 6,
+        "salary": 5,
+        "target_company": 0,
+        "priority_skills": 1,
+        "title": 10,
+        "overseas": 0
+      },
+      "skills_match": [
+        "network"
+      ],
+      "skills_gap": [
+        "3cx",
+        "active directory",
+        "algar",
+        "algar telecom",
+        "analise de logs",
+        "asterisk",
+        "atendimento tecnico",
+        "avaya",
+        "aws",
+        "azure",
+        "bgp",
+        "broadworks",
+        "call center",
+        "cdr",
+        "cisco",
+        "cloud",
+        "codec",
+        "codecs",
+        "comunicacoes unificadas",
+        "contact center",
+        "cybersecurity",
+        "digitro",
+        "dns",
+        "documentacao tecnica",
+        "e1",
+        "embratel",
+        "firewall",
+        "fortigate",
+        "freeswitch",
+        "g.711",
+        "g.729",
+        "gateway",
+        "gcp",
+        "genesys",
+        "grandstream",
+        "huawei",
+        "intelbras",
+        "ip pbx",
+        "isdn",
+        "khomp",
+        "leucotron",
+        "linux",
+        "mikrotik",
+        "nat",
+        "networking",
+        "nivel 2",
+        "noc",
+        "olt",
+        "operadora",
+        "ordem de servico",
+        "pabx",
+        "pabx ip",
+        "qos",
+        "ramais",
+        "ramal",
+        "rede",
+        "redes",
+        "rtp",
+        "sbc",
+        "sd-wan",
+        "seguranca da informacao",
+        "session border controller",
+        "sip",
+        "sip trunk",
+        "sql server",
+        "srtp",
+        "stun",
+        "suporte nivel 2",
+        "suporte tecnico",
+        "teams",
+        "tim brasil",
+        "troubleshooting",
+        "turn",
+        "unified communications",
+        "ura",
+        "vlan",
+        "vmware",
+        "voip",
+        "vpn",
+        "webex",
+        "windows server",
+        "wireguard",
+        "wireshark",
+        "yealink",
+        "zoom phone"
+      ],
+      "fit_level": "baixo",
+      "status": "nova",
+      "applied_at": null,
+      "cover_letter": null,
+      "contact_email": null,
+      "recruiter": null,
+      "valid_through": null,
+      "company_logo": "https://media.licdn.com/dms/image/v2/C560BAQGQaKVqW_7r0A/company-logo_100_100/company-logo_100_100/0/1630657478574/lgatelecom_logo?e=2147483647&v=beta&t=GShrkBqIB8ypJE2nbeOKqB1bIQ6ivtF7gtJXPwiFNEg",
+      "is_overseas": true,
+      "latam_ok": false,
+      "title_class": "core",
+      "target_company": false,
+      "priority_skills": [
+        "network"
+      ],
+      "work_mode": "onsite",
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
+    },
+    {
+      "id": "cbe06378ad04025b",
+      "title": "Engineer-Teams Unified Communications",
+      "company": "Unisys",
+      "location": "Gurgaon, Harianá, Índia",
+      "salary": "",
+      "description": "What Success Looks Like In This Role Must possess good working knowledge of Microsoft Teams, MS Teams Meeting Rooms. Working experience on SBCs/vSBCs such as AudioCodes, Ribbon or similar technologies. May have worked on various Meeting Room Devices such as Poly, Lenovo, Crestron, Surface Hub etc. May have knowledge of any contact center solutions such as Anywhere 365, Luware etc. Good understanding of Teams Admin Center and various tools within the same. Should be Strong in Networking concepts and knowledge of VoIP with Routing & Switching Protocols, TCP/IP, QoS, SIP, VLANs, and WAN protocols and technologies. Must have prior experience providing technical support to Enterprise Customers. In-depth Knowledge of Media gateways & Session Border Controllers. Good knowledge in Microsoft Office Products (Excel, PowerPoint, Outlook etc.). Outstanding attention to detail and capacity to demonstrate continual learning. Good analytical and problem-solving capabilities. Excellent deductive and inductive reasoning skills. Strong interpersonal verbal and written skills. Ability to work both individually and with teams. You will be successful in this role if you have: 3+ years of working with Microsoft Teams, Direct Routing, SBCs, MTRs 2 years of Microsoft and Networking Technical Experience Advance level understanding of MS Teams and/or other UC related technologies. Proven ability to work on large-scale global deployments in multiple locations. Strong understanding of networks and related WAN/LAN technologies Microsoft Certifications in the Microsoft technologies required for this position. BA/BS degree and 3-5 years’ relevant experience OR equivalent combination of education and experience Unisys is proud to be an equal opportunity employer that considers all qualified applicants without regard to age, blood type, caste, citizenship, color, disability, family medical history, family status, ethnicity, gender, gender expression, gender identity, genetic information, marital status, national origin, parental status, pregnancy, race, religion, sex, sexual orientation, transgender status, veteran status or any other category protected by law. Local employment practices and rights may vary by jurisdiction and are subject to applicable local laws. This commitment includes our efforts to provide for all those who seek to express interest in employment the opportunity to participate without barriers. If you are a US job seeker unable to review the job opportunities herein, or cannot otherwise complete your expression of interest, without additional assistance and would like to discuss a request for reasonable accommodation, please contact our Global Recruiting organization at GlobalRecruiting@unisys.com . US job seekers can find more information about Unisys’ EEO commitment here . Show more Show less",
+      "url": "https://in.linkedin.com/jobs/view/engineer-teams-unified-communications-at-unisys-4503710968",
+      "source": "LinkedIn",
+      "published_at": "2026-12-17",
+      "found_at": "2026-12-18T16:35:48.360123+00:00",
+      "score": 49,
+      "score_breakdown": {
+        "skills": 16,
+        "location": 0,
+        "level": 10,
+        "keywords": 10,
+        "salary": 5,
+        "target_company": 0,
+        "priority_skills": 2,
+        "title": 10,
+        "overseas": 0
+      },
+      "skills_match": [
+        "contact center",
+        "networking",
+        "qos",
+        "sip",
+        "teams",
+        "unified communications",
+        "voip"
+      ],
+      "skills_gap": [
+        "3cx",
+        "active directory",
+        "algar",
+        "algar telecom",
+        "analise de logs",
+        "asterisk",
+        "atendimento tecnico",
+        "avaya",
+        "aws",
+        "azure",
+        "bgp",
+        "broadworks",
+        "call center",
+        "cdr",
+        "cisco",
+        "cloud",
+        "codec",
+        "codecs",
+        "comunicacoes unificadas",
+        "cybersecurity",
+        "digitro",
+        "dns",
+        "documentacao tecnica",
+        "e1",
+        "embratel",
+        "firewall",
+        "fortigate",
+        "freeswitch",
+        "g.711",
+        "g.729",
+        "gateway",
+        "gcp",
+        "genesys",
+        "grandstream",
+        "huawei",
+        "intelbras",
+        "ip pbx",
+        "isdn",
+        "khomp",
+        "leucotron",
+        "linux",
+        "mikrotik",
+        "nat",
+        "network",
+        "nivel 2",
+        "noc",
+        "olt",
+        "operadora",
+        "ordem de servico",
+        "pabx",
+        "pabx ip",
+        "ramais",
+        "ramal",
+        "rede",
+        "redes",
+        "rtp",
+        "sbc",
+        "sd-wan",
+        "seguranca da informacao",
+        "session border controller",
+        "sip trunk",
+        "sql server",
+        "srtp",
+        "stun",
+        "suporte nivel 2",
+        "suporte tecnico",
+        "tim brasil",
+        "troubleshooting",
+        "turn",
+        "ura",
+        "vlan",
+        "vmware",
+        "vpn",
+        "webex",
+        "windows server",
+        "wireguard",
+        "wireshark",
+        "yealink",
+        "zoom phone"
+      ],
+      "fit_level": "baixo",
+      "status": "nova",
+      "applied_at": null,
+      "cover_letter": null,
+      "contact_email": "globalrecruiting@unisys.com",
+      "recruiter": null,
+      "valid_through": "2027-01-16T16:09:18.000Z",
+      "company_logo": "https://media.licdn.com/dms/image/v2/C4E0BAQGP5PO--smhpQ/company-logo_100_100/company-logo_100_100/0/1669644012632/unisys_logo?e=2147483647&v=beta&t=umb8iP0FSyszRAXDeGsJpUGK6O-4wNFoU_SMGnzdc28",
+      "is_overseas": true,
+      "latam_ok": false,
+      "title_class": "core",
+      "target_company": false,
+      "priority_skills": [
+        "networking",
+        "unified communications"
+      ],
+      "work_mode": "onsite",
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
+    },
+    {
+      "id": "833aac077d6ea3be",
+      "title": "Técnico Telecom Corporativo Pleno",
+      "company": "Vivo (Telefônica Brasil)",
+      "location": "São Paulo, SP",
+      "salary": "",
+      "description": "Descrição da vaga Vice-Presidência: Engenharia Serviços ao Cliente Dir Operação Redes Local de Trabalho: Vila Mariana/SP Para que o cliente tenha uma melhor experiência com os nossos serviços, temos o time de Engenharia e Serviços ao Cliente. A equipe de Engenharia tem a missão de buscar novas tecnologias, planejar a rede da telefônica e buscar a expansão tecnológica dos nossos produtos e da nossa rede. E o time de Serviços ao Cliente garante rapidez e qualidade no reparo, instalação e manutenção das linhas dos clientes B2B e B2C das redes de fixo, móvel e TV. Por meio de projetos e planejamento consistentes, colocamos em prática a evolução tecnológica da empresa, aumentando a capacidade das redes. Quer fazer parte deste time? Então vem!a área/VP, e principal objetivo do cargo pleiteado >> Responsabilidades e atribuições Executar testes de homologação em dispositivos e elementos de rede, aplicar testes de interoperabilidade com os demais equipamentos e reporta problemas. Responsável pela triagem e diagnóstico de falhas das reclamações técnicas e reparos B2B DADOS, direcionando os tickets conforme processos da esteira de reparo; Responsável por despachar tickets de defeito para técnicos de campo e associação de cenários massivos. Requisitos e qualificações Formação Técnica Compelta; Será um diferencial -Técnico/Tecnólogo em TI ou Telecom; Atuação na área de Triagem/diagnóstico e Configuração de clientes corporativos, desenvolvendo atividades como análises, configurações, troubleshooting, suporte técnico nos produtos de B2B avançado; Configuração e Troubleshooting de roteadores de clientes corporativos em Rede IP MPLS e Frame Relay; Configurações em roteadores Cisco, 3Com/HP MSR, Juniper e Huawei; Suporte em redes LAN e WAN. Informações adicionais Veja o que ofereceremos* para você: Na Vivo não medimos esforços em apoiar e valorizar nossos colaboradores. Não são apenas excelentes benefícios, mas também flexíveis. Escolher o benefício ideal para você e seus dependentes, numa plataforma digital com diversas categorias de Academia, VR, VA, Auxílio Farmácia, Assistência Médica, Odontológica e Seguro de Vida; Celular corporativo. Sim, um smartphone novinho para você! Plano de voz e Dados ilimitado! Sim ilimitado! Com a melhor rede móvel, ainda mais rápida com o 5G da Vivo! Uma oferta exclusiva da Vivo, com desconto especial em linha fixa, banda larga, TV e apps; Terá direito a receber Bônus ou PPR anual; Planejará seu futuro através do plano de Previdência Privada; Tem filhos? Terá direito a um subsídio para ajudar nas despesas com escola, creche ou babá; Viver em um ambiente que respeitará sua personalidade, seu estilo de se vestir, seu jeito de ser e poderá ser autêntico. #VemdeVocê Trabalhar remotamente até 2 vezes por semana. #Mobility Ter flexibilidade de horário; Aproveitar um dia de folga (Day off) para comemorar seu aniversário; Participar de um dos maiores programas de voluntariado corporativo para você transformar o mundo; Usufruir do nosso Pr",
+      "url": "https://br.linkedin.com/jobs/view/t%C3%A9cnico-telecom-corporativo-pleno-at-vivo-telef%C3%B4nica-brasil-4501266474",
+      "source": "LinkedIn",
+      "published_at": "2026-12-14",
+      "found_at": "2026-12-18T16:36:02.344465+00:00",
+      "score": 49,
+      "score_breakdown": {
+        "skills": 10,
+        "location": 0,
+        "level": 15,
+        "keywords": 10,
+        "salary": 5,
+        "target_company": 15,
+        "priority_skills": 1,
+        "title": 10,
+        "overseas": 0
+      },
+      "skills_match": [
+        "cisco",
+        "huawei",
+        "rede",
+        "redes",
+        "troubleshooting"
+      ],
+      "skills_gap": [
+        "3cx",
+        "active directory",
+        "algar",
+        "algar telecom",
+        "analise de logs",
+        "asterisk",
+        "atendimento tecnico",
+        "avaya",
+        "aws",
+        "azure",
+        "bgp",
+        "broadworks",
+        "call center",
+        "cdr",
+        "cloud",
+        "codec",
+        "codecs",
+        "comunicacoes unificadas",
+        "contact center",
+        "cybersecurity",
+        "digitro",
+        "dns",
+        "documentacao tecnica",
+        "e1",
+        "embratel",
+        "firewall",
+        "fortigate",
+        "freeswitch",
+        "g.711",
+        "g.729",
+        "gateway",
+        "gcp",
+        "genesys",
+        "grandstream",
+        "intelbras",
+        "ip pbx",
+        "isdn",
+        "khomp",
+        "leucotron",
+        "linux",
+        "mikrotik",
+        "nat",
+        "network",
+        "networking",
+        "nivel 2",
+        "noc",
+        "olt",
+        "operadora",
+        "ordem de servico",
+        "pabx",
+        "pabx ip",
+        "qos",
+        "ramais",
+        "ramal",
+        "rtp",
+        "sbc",
+        "sd-wan",
+        "seguranca da informacao",
+        "session border controller",
+        "sip",
+        "sip trunk",
+        "sql server",
+        "srtp",
+        "stun",
+        "suporte nivel 2",
+        "suporte tecnico",
+        "teams",
+        "tim brasil",
+        "turn",
+        "unified communications",
+        "ura",
+        "vlan",
+        "vmware",
+        "voip",
+        "vpn",
+        "webex",
+        "windows server",
+        "wireguard",
+        "wireshark",
+        "yealink",
+        "zoom phone"
+      ],
+      "fit_level": "baixo",
+      "status": "nova",
+      "applied_at": null,
+      "cover_letter": null,
+      "contact_email": null,
+      "recruiter": null,
+      "valid_through": "2027-01-13T18:31:42.000Z",
+      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHykJVibhRnfg/company-logo_100_100/B4DZ83n_bRIEAI-/0/1783344658341/vivo_telefonicabr_logo?e=2147483647&v=beta&t=ZujVc0TLua8cJkw86WbIhWJHudAYJ3HfMqBCGi7xdBY",
+      "is_overseas": true,
+      "latam_ok": true,
+      "title_class": "core",
+      "target_company": true,
+      "priority_skills": [
+        "redes"
+      ],
+      "work_mode": "onsite",
+      "last_seen_at": "2026-12-18T16:36:08.516013+00:00"
     }
   ],
-  "last_updated": "2026-12-17T17:02:45.896359+00:00",
+  "last_updated": "2026-12-18T16:36:11.264217+00:00",
   "stats": {
-    "total": 102,
+    "total": 104,
     "alto_fit": 8,
     "medio_fit": 18,
-    "baixo_fit": 76,
+    "baixo_fit": 78,
     "enviadas": 1
   }
 }
